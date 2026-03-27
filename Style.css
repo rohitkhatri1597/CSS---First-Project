@@ -1,0 +1,56 @@
+body{
+    background-color: darkgray;
+}
+.Head{
+    background-color: white;
+    text-align: center;
+    margin: 2px;
+    padding: 20px;
+    border: 2px solid lightskyblue;
+}
+.Second{
+    background-color: lightcyan;
+    border: 1px solid rgba(64, 193, 131, 0.868);
+    padding: 1px;
+    margin: 10px;
+    text-align: center;
+}
+.First_B{
+    background-color: white;
+    border: 1px solid rgb(48, 136, 136);
+    padding: 12px;
+    margin: 3px
+}
+.Third{
+    background-color: white;
+    padding: 30px;
+    margin: 15px;
+}
+img{
+    border: 2px solid lightblue;
+    padding: 2px;
+}
+footer{
+    text-align: center;
+    padding: 10px 5px;
+    font-size: 25px;
+    margin: 15px;
+    background-color: white;
+    border: 2px solid lightblue;
+}
+.C_Section{
+    background-color: rgb(240, 245, 229);
+    margin: 15px;
+    padding: 18px 18px;
+}
+img{
+    border: 2px solid lightslategray;
+}
+#A{
+    text-decoration: none;
+    color: black;
+    margin: 20px;
+    padding: 8px;
+    border: 1px solid black;
+    background-color: white;
+}
